@@ -1,0 +1,22 @@
+# Python Cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv
+venv/
+
+# Environment variables and secrets
+.env
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+
+# Editor files
+*.swp
+*.swo
